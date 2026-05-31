@@ -1,0 +1,16 @@
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Release\net8.0\ADAPTAnalyzer.Infrastructure.deps.json
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Release\net8.0\ADAPTAnalyzer.Infrastructure.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Release\net8.0\ADAPTAnalyzer.Infrastructure.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Release\net8.0\ADAPTAnalyzer.Core.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Release\net8.0\ADAPTAnalyzer.Core.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAnalyzer.Infrastructure.csproj.AssemblyReference.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAnalyzer.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAnalyzer.Infrastructure.AssemblyInfoInputs.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAnalyzer.Infrastructure.AssemblyInfo.cs
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAnalyzer.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAnalyzer.Infrastructure.sourcelink.json
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAna.7B4A91F4.Up2Date
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAnalyzer.Infrastructure.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\refint\ADAPTAnalyzer.Infrastructure.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ADAPTAnalyzer.Infrastructure.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Release\net8.0\ref\ADAPTAnalyzer.Infrastructure.dll

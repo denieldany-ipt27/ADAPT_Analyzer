@@ -1,0 +1,12 @@
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\bin\Release\net8.0\ADAPTAnalyzer.Core.deps.json
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\bin\Release\net8.0\ADAPTAnalyzer.Core.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\bin\Release\net8.0\ADAPTAnalyzer.Core.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\ADAPTAnalyzer.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\ADAPTAnalyzer.Core.AssemblyInfoInputs.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\ADAPTAnalyzer.Core.AssemblyInfo.cs
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\ADAPTAnalyzer.Core.csproj.CoreCompileInputs.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\ADAPTAnalyzer.Core.sourcelink.json
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\ADAPTAnalyzer.Core.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\refint\ADAPTAnalyzer.Core.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\ADAPTAnalyzer.Core.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Core\obj\Release\net8.0\ref\ADAPTAnalyzer.Core.dll
