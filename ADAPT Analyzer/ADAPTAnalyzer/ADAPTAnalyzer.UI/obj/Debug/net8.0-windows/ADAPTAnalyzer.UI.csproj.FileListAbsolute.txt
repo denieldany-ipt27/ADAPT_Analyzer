@@ -1,0 +1,64 @@
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.exe
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.deps.json
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.runtimeconfig.json
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\System.DirectoryServices.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\System.DirectoryServices.Protocols.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.DirectoryServices.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.Core.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.Infrastructure.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.Core.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.Infrastructure.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.csproj.AssemblyReference.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\App.g.cs
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI_MarkupCompile.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI_MarkupCompile.lref
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.g.resources
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.AssemblyInfoInputs.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.AssemblyInfo.cs
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.csproj.CoreCompileInputs.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAna.1E80A93F.Up2Date
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\refint\ADAPTAnalyzer.UI.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.genruntimeconfig.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ref\ADAPTAnalyzer.UI.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.exe
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.deps.json
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.runtimeconfig.json
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.UI.pdb
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\System.DirectoryServices.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\System.DirectoryServices.Protocols.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.DirectoryServices.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.Core.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.Infrastructure.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.Core.pdb
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\bin\Debug\net8.0-windows\ADAPTAnalyzer.Infrastructure.pdb
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.csproj.AssemblyReference.cache
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\MainWindow.g.cs
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\App.g.cs
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI_MarkupCompile.cache
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI_MarkupCompile.lref
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\MainWindow.baml
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.g.resources
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.GeneratedMSBuildEditorConfig.editorconfig
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.AssemblyInfoInputs.cache
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.AssemblyInfo.cs
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.csproj.CoreCompileInputs.cache
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAna.1E80A93F.Up2Date
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\refint\ADAPTAnalyzer.UI.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.pdb
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ADAPTAnalyzer.UI.genruntimeconfig.cache
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.UI\obj\Debug\net8.0-windows\ref\ADAPTAnalyzer.UI.dll

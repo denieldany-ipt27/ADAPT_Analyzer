@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "7FbrXET/Hts=",
+  "success": true,
+  "projectFilePath": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\danie\\.nuget\\packages\\system.directoryservices\\10.0.7\\system.directoryservices.10.0.7.nupkg.sha512",
+    "C:\\Users\\danie\\.nuget\\packages\\system.directoryservices.protocols\\10.0.7\\system.directoryservices.protocols.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

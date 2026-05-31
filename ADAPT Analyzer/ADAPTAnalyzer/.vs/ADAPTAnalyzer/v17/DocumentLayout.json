@@ -1,0 +1,330 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\adaptanalyzer.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\adaptanalyzer.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.infrastructure\\adaptanalyzer.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|solutionrelative:adaptanalyzer.infrastructure\\adaptanalyzer.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|solutionrelative:adaptanalyzer.ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|solutionrelative:adaptanalyzer.ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.infrastructure\\collectors\\ldapaddatacollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|solutionrelative:adaptanalyzer.infrastructure\\collectors\\ldapaddatacollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\interfaces\\iaddatacollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\interfaces\\iaddatacollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\aduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\models\\aduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.ui\\adaptanalyzer.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|solutionrelative:adaptanalyzer.ui\\adaptanalyzer.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\analysis\\adanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\analysis\\adanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\analysis\\riskengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\analysis\\riskengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\graph\\attackpathanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\graph\\attackpathanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\graph\\attackgraphbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\graph\\attackgraphbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\graph\\attackgraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\graph\\attackgraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\adanalysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\models\\adanalysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\risklevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\models\\risklevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\adcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\models\\adcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\adgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|solutionrelative:adaptanalyzer.core\\models\\adgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.infrastructure\\ldap\\ldaphealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|solutionrelative:adaptanalyzer.infrastructure\\ldap\\ldaphealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|c:\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.infrastructure\\ldap\\ldapconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|solutionrelative:adaptanalyzer.infrastructure\\ldap\\ldapconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 320,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ADAPTAnalyzer.UI.csproj",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj",
+              "RelativeToolTip": "ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T12:35:28.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdAnalyzer.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Analysis\\AdAnalyzer.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Analysis\\AdAnalyzer.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Analysis\\AdAnalyzer.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Analysis\\AdAnalyzer.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:34:40.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RiskEngine.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Analysis\\RiskEngine.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Analysis\\RiskEngine.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Analysis\\RiskEngine.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Analysis\\RiskEngine.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAUwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:34:35.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AttackPathAnalyzer.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackPathAnalyzer.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Graph\\AttackPathAnalyzer.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackPathAnalyzer.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Graph\\AttackPathAnalyzer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:33:54.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AttackGraphBuilder.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackGraphBuilder.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Graph\\AttackGraphBuilder.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackGraphBuilder.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Graph\\AttackGraphBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:33:47.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AttackGraph.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackGraph.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Graph\\AttackGraph.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackGraph.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Graph\\AttackGraph.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:33:11.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LdapAdDataCollector.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Collectors\\LdapAdDataCollector.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Infrastructure\\Collectors\\LdapAdDataCollector.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Collectors\\LdapAdDataCollector.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Infrastructure\\Collectors\\LdapAdDataCollector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:31:55.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAdDataCollector.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Interfaces\\IAdDataCollector.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Interfaces\\IAdDataCollector.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Interfaces\\IAdDataCollector.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Interfaces\\IAdDataCollector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:30:52.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdAnalysisResult.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdAnalysisResult.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\AdAnalysisResult.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdAnalysisResult.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\AdAnalysisResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:30:15.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RiskLevel.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\RiskLevel.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\RiskLevel.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\RiskLevel.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\RiskLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:30:02.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdComputer.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdComputer.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\AdComputer.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdComputer.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\AdComputer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:28:05.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdGroup.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdGroup.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\AdGroup.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdGroup.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\AdGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:27:53.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdUser.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdUser.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\AdUser.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdUser.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\AdUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:27:27.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ADAPTAnalyzer.Core.csproj",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T12:22:11.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LdapHealthCheck.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Ldap\\LdapHealthCheck.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Infrastructure\\Ldap\\LdapHealthCheck.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Ldap\\LdapHealthCheck.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Infrastructure\\Ldap\\LdapHealthCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:51:33.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LdapConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Ldap\\LdapConnectionFactory.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Infrastructure\\Ldap\\LdapConnectionFactory.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Ldap\\LdapConnectionFactory.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Infrastructure\\Ldap\\LdapConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:51:07.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ADAPTAnalyzer.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+              "RelativeToolTip": "ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T11:50:12.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.UI\\MainWindow.xaml",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\MainWindow.xaml",
+              "RelativeToolTip": "ADAPTAnalyzer.UI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T11:48:19.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.UI\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.UI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:48:18.696Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\analysis\\adanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\adanalysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\graph\\attackgraphbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\interfaces\\iaddatacollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.infrastructure\\collectors\\ldapaddatacollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\aduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\analysis\\riskengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029D0E10-41DB-4320-B80B-A3040D92A9A0}|ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.ui\\adaptanalyzer.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.infrastructure\\ldap\\ldapconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.infrastructure\\adaptanalyzer.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\risklevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\adaptanalyzer.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\graph\\attackpathanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\graph\\attackgraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\adcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E438A02E-D05C-4129-8FF5-845DE327ABB3}|ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.core\\models\\adgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57F91169-A8FD-41D3-B71D-A436E7D2D6B9}|ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj|\\\\vmware-host\\shared folders\\dev\\adapt analyzer\\adaptanalyzer\\adaptanalyzer.infrastructure\\ldap\\ldaphealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 320,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AttackPathAnalyzer.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackPathAnalyzer.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Graph\\AttackPathAnalyzer.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackPathAnalyzer.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Graph\\AttackPathAnalyzer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttackGraphBuilder.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackGraphBuilder.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Graph\\AttackGraphBuilder.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackGraphBuilder.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Graph\\AttackGraphBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AttackGraph.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackGraph.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Graph\\AttackGraph.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Graph\\AttackGraph.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Graph\\AttackGraph.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LdapAdDataCollector.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Collectors\\LdapAdDataCollector.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Infrastructure\\Collectors\\LdapAdDataCollector.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Collectors\\LdapAdDataCollector.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Infrastructure\\Collectors\\LdapAdDataCollector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.UI\\MainWindow.xaml.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.UI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAswFoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ADAPTAnalyzer.Infrastructure.csproj",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+              "RelativeToolTip": "ADAPTAnalyzer.Infrastructure\\ADAPTAnalyzer.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T13:12:31.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RiskEngine.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Analysis\\RiskEngine.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Analysis\\RiskEngine.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Analysis\\RiskEngine.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Analysis\\RiskEngine.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdAnalyzer.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Analysis\\AdAnalyzer.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Analysis\\AdAnalyzer.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Analysis\\AdAnalyzer.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Analysis\\AdAnalyzer.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwEEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ADAPTAnalyzer.UI.csproj",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj",
+              "RelativeToolTip": "ADAPTAnalyzer.UI\\ADAPTAnalyzer.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T13:12:30.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAdDataCollector.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Interfaces\\IAdDataCollector.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Interfaces\\IAdDataCollector.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Interfaces\\IAdDataCollector.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Interfaces\\IAdDataCollector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdAnalysisResult.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdAnalysisResult.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\AdAnalysisResult.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdAnalysisResult.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\AdAnalysisResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RiskLevel.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\RiskLevel.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\RiskLevel.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\RiskLevel.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\RiskLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdComputer.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdComputer.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\AdComputer.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdComputer.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\AdComputer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdGroup.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdGroup.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\AdGroup.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdGroup.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\AdGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdUser.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdUser.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\Models\\AdUser.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\Models\\AdUser.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\Models\\AdUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ADAPTAnalyzer.Core.csproj",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj",
+              "RelativeToolTip": "ADAPTAnalyzer.Core\\ADAPTAnalyzer.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T13:12:31.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LdapHealthCheck.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Ldap\\LdapHealthCheck.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Infrastructure\\Ldap\\LdapHealthCheck.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Ldap\\LdapHealthCheck.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Infrastructure\\Ldap\\LdapHealthCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LdapConnectionFactory.cs",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Ldap\\LdapConnectionFactory.cs",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.Infrastructure\\Ldap\\LdapConnectionFactory.cs",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.Infrastructure\\Ldap\\LdapConnectionFactory.cs",
+              "RelativeToolTip": "ADAPTAnalyzer.Infrastructure\\Ldap\\LdapConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:12:31.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ADAPTAnalyzer.UI\\MainWindow.xaml",
+              "ToolTip": "\\\\vmware-host\\Shared Folders\\Dev\\ADAPT Analyzer\\ADAPTAnalyzer\\ADAPTAnalyzer.UI\\MainWindow.xaml",
+              "RelativeToolTip": "ADAPTAnalyzer.UI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-26T13:12:31.113Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

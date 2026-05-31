@@ -1,0 +1,30 @@
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Infrastructure.deps.json
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Infrastructure.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Infrastructure.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Core.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Core.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.csproj.AssemblyReference.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.AssemblyInfoInputs.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.AssemblyInfo.cs
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAna.7B4A91F4.Up2Date
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\refint\ADAPTAnalyzer.Infrastructure.dll
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.pdb
+C:\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ref\ADAPTAnalyzer.Infrastructure.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Infrastructure.deps.json
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Infrastructure.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Infrastructure.pdb
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Core.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\bin\Debug\net8.0\ADAPTAnalyzer.Core.pdb
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.csproj.AssemblyReference.cache
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.AssemblyInfoInputs.cache
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.AssemblyInfo.cs
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.csproj.CoreCompileInputs.cache
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAna.7B4A91F4.Up2Date
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\refint\ADAPTAnalyzer.Infrastructure.dll
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ADAPTAnalyzer.Infrastructure.pdb
+\\vmware-host\Shared Folders\Dev\ADAPT Analyzer\ADAPTAnalyzer\ADAPTAnalyzer.Infrastructure\obj\Debug\net8.0\ref\ADAPTAnalyzer.Infrastructure.dll
